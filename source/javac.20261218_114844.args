@@ -1,0 +1,15 @@
+-proc:none
+-d
+/tmp/claude-0/-home-claude/83a06137-d5ca-5a74-9057-5268586e191f/scratchpad/javac20-tu7g
+src/main/java/com/example/hlmovement/mixin/CameraMixin.java
+src/main/java/com/example/hlmovement/mixin/LivingEntityMixin.java
+src/main/java/com/example/hlmovement/mixin/SoundManagerMixin.java
+src/main/java/com/example/hlmovement/mixin/EntityMixin.java
+src/main/java/com/example/hlmovement/mixin/MinecraftMixin.java
+src/main/java/com/example/hlmovement/server/HlServer.java
+src/main/java/com/example/hlmovement/HlSoundIds.java
+src/main/java/com/example/hlmovement/client/HlMovement.java
+src/main/java/com/example/hlmovement/client/HlMovementClient.java
+src/main/java/com/example/hlmovement/client/HlSounds.java
+src/main/java/com/example/hlmovement/client/HlView.java
+src/main/java/com/example/hlmovement/HlMovementMod.java

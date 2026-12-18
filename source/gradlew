@@ -1,0 +1,13 @@
+#!/bin/sh
+# Bootstrap for Gradle 8.14.3: downloads Gradle once into ~/.gradle/wrappers and runs it.
+GRADLE_VERSION=8.14.3
+WRAP_DIR="$HOME/.gradle/wrappers"
+GRADLE_HOME="$WRAP_DIR/gradle-$GRADLE_VERSION"
+if [ ! -x "$GRADLE_HOME/bin/gradle" ]; then
+    echo "Downloading Gradle $GRADLE_VERSION (one time)..."
+    mkdir -p "$WRAP_DIR"
+    curl -fsSL -o "$WRAP_DIR/gradle.zip" "https://services.gradle.org/distributions/gradle-$GRADLE_VERSION-bin.zip" \
+        && unzip -q -o "$WRAP_DIR/gradle.zip" -d "$WRAP_DIR" \
+        && rm -f "$WRAP_DIR/gradle.zip" || { echo "Failed to download Gradle."; exit 1; }
+fi
+exec "$GRADLE_HOME/bin/gradle" "$@"

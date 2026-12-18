@@ -1,0 +1,124 @@
+{
+  "action": {
+    "sounds": [
+      "hlmovement:action/blip"
+    ]
+  },
+  "bow/shoot": {
+    "sounds": [
+      "hlmovement:bow/shoot/xbow_hit2"
+    ]
+  },
+  "hurt/drown": {
+    "sounds": [
+      "hlmovement:hurt/drown/pl_swim1",
+      "hlmovement:hurt/drown/pl_swim2",
+      "hlmovement:hurt/drown/pl_swim3",
+      "hlmovement:hurt/drown/pl_swim4"
+    ]
+  },
+  "hurt/fall": {
+    "sounds": [
+      "hlmovement:hurt/fall/pl_fallpain1",
+      "hlmovement:hurt/fall/pl_fallpain2",
+      "hlmovement:hurt/fall/pl_fallpain3"
+    ]
+  },
+  "hurt/pain": {
+    "sounds": [
+      "hlmovement:hurt/pain/pl_pain2",
+      "hlmovement:hurt/pain/pl_pain4",
+      "hlmovement:hurt/pain/pl_pain5",
+      "hlmovement:hurt/pain/pl_pain6",
+      "hlmovement:hurt/pain/pl_pain7"
+    ]
+  },
+  "jump": {
+    "sounds": [
+      "hlmovement:jump/pl_jump1"
+    ]
+  },
+  "land": {
+    "sounds": [
+      "hlmovement:land/pl_jumpland2"
+    ]
+  },
+  "step/bars": {
+    "sounds": [
+      "hlmovement:step/bars/pl_grate1",
+      "hlmovement:step/bars/pl_grate2",
+      "hlmovement:step/bars/pl_grate3",
+      "hlmovement:step/bars/pl_grate4"
+    ]
+  },
+  "step/ceramic": {
+    "sounds": [
+      "hlmovement:step/ceramic/pl_tile1",
+      "hlmovement:step/ceramic/pl_tile2",
+      "hlmovement:step/ceramic/pl_tile3",
+      "hlmovement:step/ceramic/pl_tile4",
+      "hlmovement:step/ceramic/pl_tile5"
+    ]
+  },
+  "step/default": {
+    "sounds": [
+      "hlmovement:step/default/pl_step1",
+      "hlmovement:step/default/pl_step2",
+      "hlmovement:step/default/pl_step3",
+      "hlmovement:step/default/pl_step4"
+    ]
+  },
+  "step/ladder": {
+    "sounds": [
+      "hlmovement:step/ladder/pl_ladder1",
+      "hlmovement:step/ladder/pl_ladder2",
+      "hlmovement:step/ladder/pl_ladder3",
+      "hlmovement:step/ladder/pl_ladder4"
+    ]
+  },
+  "step/metal": {
+    "sounds": [
+      "hlmovement:step/metal/pl_duct1",
+      "hlmovement:step/metal/pl_duct2",
+      "hlmovement:step/metal/pl_duct3",
+      "hlmovement:step/metal/pl_duct4",
+      "hlmovement:step/metal/pl_metal1",
+      "hlmovement:step/metal/pl_metal2",
+      "hlmovement:step/metal/pl_metal3",
+      "hlmovement:step/metal/pl_metal4"
+    ]
+  },
+  "step/soil": {
+    "sounds": [
+      "hlmovement:step/soil/pl_dirt1",
+      "hlmovement:step/soil/pl_dirt2",
+      "hlmovement:step/soil/pl_dirt3",
+      "hlmovement:step/soil/pl_dirt4"
+    ]
+  },
+  "step/swim": {
+    "sounds": [
+      "hlmovement:step/swim/pl_wade1",
+      "hlmovement:step/swim/pl_wade2",
+      "hlmovement:step/swim/pl_wade3",
+      "hlmovement:step/swim/pl_wade4"
+    ]
+  },
+  "sword/hit": {
+    "sounds": [
+      "hlmovement:sword/hit/cbar_hitbod1",
+      "hlmovement:sword/hit/cbar_hitbod2",
+      "hlmovement:sword/hit/cbar_hitbod3"
+    ]
+  },
+  "sword/miss": {
+    "sounds": [
+      "hlmovement:sword/miss/cbar_miss1"
+    ]
+  },
+  "death": {
+    "sounds": [
+      "hlmovement:death/monitorbeep3"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "hlmovement",
+  "version": "${version}",
+  "name": "HL Movement",
+  "description": "Half-Life 1 (GoldSrc) movement: air strafing, bunny hopping, GoldSrc friction, plus Half-Life sound effects for footsteps, jumps, pain, swings and the right-click action sound.",
+  "authors": [
+    "hlmovement"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.hlmovement.HlMovementMod"
+    ],
+    "client": [
+      "com.example.hlmovement.client.HlMovementClient"
+    ]
+  },
+  "mixins": [
+    "hlmovement.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
